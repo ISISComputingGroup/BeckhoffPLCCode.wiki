@@ -3,4 +3,4 @@ This provides a two part service by enabling verification of new software additi
 
 
 
-[[images/VISU GUIDE/#1. MainScreen.png]]
+[[images/visuBasicGuide.png]]  [[images/VISU_GUIDE/MainScreen.png]]
